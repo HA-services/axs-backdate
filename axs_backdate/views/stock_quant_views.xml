@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_stock_quant_inventory_backdate" model="ir.ui.view">
+        <field name="name">stock.quant.inventory.axs.backdate</field>
+        <field name="model">stock.quant</field>
+        <field name="inherit_id" ref="stock.view_stock_quant_tree_inventory_editable"/>
+        <field name="arch" type="xml">
+            <field name="inventory_quantity" position="after">
+                <field name="axb_allowed" invisible="1"/>
+                <field name="axb_backdate" groups="axs_backdate.group_axb_backdate" optional="show" attrs="{'readonly': [('axb_allowed', '=', False)]}"/>
+                <field name="axb_remark" groups="axs_backdate.group_axb_backdate" optional="hide" attrs="{'readonly': [('axb_allowed', '=', False)]}"/>
+            </field>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_backdate_log_user,backdate log user,model_axb_backdate_log,group_axb_backdate,1,0,0,0
+access_backdate_log_auditor,backdate log auditor,model_axb_backdate_log,group_axb_auditor,1,0,0,0
+access_mass_backdate_user,mass backdate user,model_axb_mass_backdate,group_axb_backdate,1,1,1,1

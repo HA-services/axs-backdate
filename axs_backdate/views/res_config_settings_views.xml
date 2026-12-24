@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.axs.backdate</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="95"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('settings')]" position="inside">
+                <div class="app_settings_block" data-string="Backdate" string="Backdate" data-key="axs_backdate"
+                     groups="base.group_system">
+                    <h2>Documents</h2>
+                    <div class="row mt16 o_settings_container" name="axb_documents">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_sale">
+                            <div class="o_setting_left_pane">
+                                <field name="axb_sale_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="axb_sale_enabled" string="Sales Orders"/>
+                                <div class="text-muted">Order date on confirmation, plus deliveries and invoices when linked documents are on.</div>
+                                <div class="content-group mt-2" attrs="{'invisible': [('axb_sale_enabled', '=', False)]}">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_sale_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_sale_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_sale_mass" class="me-2"/>
+                                    <label for="axb_sale_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_sale_propagate" class="me-2"/>
+                                    <label for="axb_sale_propagate" string="Backdate deliveries and invoices too" class="o_light_label"/>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_purchase">
+                            <div class="o_setting_left_pane">
+                                <field name="axb_purchase_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="axb_purchase_enabled" string="Purchase Orders"/>
+                                <div class="text-muted">Confirmation date, plus receipts and bills when linked documents are on.</div>
+                                <div class="content-group mt-2" attrs="{'invisible': [('axb_purchase_enabled', '=', False)]}">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_purchase_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_purchase_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_purchase_mass" class="me-2"/>
+                                    <label for="axb_purchase_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_purchase_propagate" class="me-2"/>
+                                    <label for="axb_purchase_propagate" string="Backdate receipts and bills too" class="o_light_label"/>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_invoice">
+                            <div class="o_setting_left_pane">
+                                <field name="axb_invoice_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="axb_invoice_enabled" string="Invoices and Bills"/>
+                                <div class="text-muted">Invoice and accounting date of invoices, bills, credit notes and debit notes.</div>
+                                <div class="content-group mt-2" attrs="{'invisible': [('axb_invoice_enabled', '=', False)]}">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_invoice_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_invoice_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_invoice_mass" class="me-2"/>
+                                    <label for="axb_invoice_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_payment">
+                            <div class="o_setting_left_pane">
+                                <field name="axb_payment_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="axb_payment_enabled" string="Payments"/>
+                                <div class="text-muted">Date of customer and vendor payments and their journal entries.</div>
+                                <div class="content-group mt-2" attrs="{'invisible': [('axb_payment_enabled', '=', False)]}">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_payment_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_payment_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_payment_mass" class="me-2"/>
+                                    <label for="axb_payment_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_picking">
+                            <div class="o_setting_left_pane">
+                                <field name="axb_picking_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="axb_picking_enabled" string="Transfers"/>
+                                <div class="text-muted">Receipts, deliveries and internal transfers with their stock moves, valuation and journal entries.</div>
+                                <div class="content-group mt-2" attrs="{'invisible': [('axb_picking_enabled', '=', False)]}">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_picking_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_picking_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_picking_mass" class="me-2"/>
+                                    <label for="axb_picking_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_scrap">
+                            <div class="o_setting_left_pane">
+                                <field name="axb_scrap_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="axb_scrap_enabled" string="Scrap Orders"/>
+                                <div class="text-muted">Scrap date with its stock moves, valuation and journal entries.</div>
+                                <div class="content-group mt-2" attrs="{'invisible': [('axb_scrap_enabled', '=', False)]}">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_scrap_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_scrap_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_scrap_mass" class="me-2"/>
+                                    <label for="axb_scrap_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_mrp">
+                            <div class="o_setting_left_pane">
+                                <field name="axb_mrp_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="axb_mrp_enabled" string="Manufacturing"/>
+                                <div class="text-muted">Manufacturing and unbuild orders with component and finished product moves.</div>
+                                <div class="content-group mt-2" attrs="{'invisible': [('axb_mrp_enabled', '=', False)]}">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_mrp_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_mrp_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_mrp_mass" class="me-2"/>
+                                    <label for="axb_mrp_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_inventory">
+                            <div class="o_setting_left_pane">
+                                <field name="axb_inventory_enabled"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="axb_inventory_enabled" string="Inventory Adjustments"/>
+                                <div class="text-muted">Counted quantities applied on a past date, with their stock moves and valuation.</div>
+                                <div class="content-group mt-2" attrs="{'invisible': [('axb_inventory_enabled', '=', False)]}">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_inventory_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_inventory_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_inventory_mass" class="me-2"/>
+                                    <label for="axb_inventory_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h2>Controls</h2>
+                    <div class="row mt16 o_settings_container" name="axb_controls">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_max_days">
+                            <div class="o_setting_right_pane">
+                                <label for="axb_max_days" string="Maximum Days in the Past"/>
+                                <div class="text-muted">Refuse backdates older than this number of days. 0 means no limit. Future dates are always refused.</div>
+                                <div class="content-group mt-2">
+                                    <field name="axb_max_days" class="w-auto"/> <span class="o_light_label">days</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axb_setting_access">
+                            <div class="o_setting_right_pane">
+                                <span class="o_form_label">Who Can Backdate</span>
+                                <div class="text-muted">Only users with the Backdate Documents access right see backdate fields and Mass Assign Backdate. Auditors open the Backdate Audit app.</div>
+                                <div class="content-group mt-2">
+                                    <button name="%(base.action_res_users)d" type="action" string="Manage Users" icon="fa-arrow-right" class="btn-link"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_backdate_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">inline</field>
+        <field name="context">{'module': 'axs_backdate', 'bin_size': False}</field>
+    </record>
+</odoo>

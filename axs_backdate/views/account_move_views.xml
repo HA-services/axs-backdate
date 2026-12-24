@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_account_move_form_backdate" model="ir.ui.view">
+        <field name="name">account.move.form.axs.backdate</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_axb_logs" type="object" class="oe_stat_button" icon="fa-history"
+                        groups="axs_backdate.group_axb_backdate,axs_backdate.group_axb_auditor" attrs="{'invisible': [('axb_log_count', '=', 0)]}">
+                    <field name="axb_log_count" widget="statinfo" string="Backdate Log"/>
+                </button>
+            </div>
+            <field name="invoice_date" position="after">
+                <field name="axb_allowed" invisible="1"/>
+                <field name="axb_remark_mode" invisible="1"/>
+                <field name="axb_backdate" groups="axs_backdate.group_axb_backdate" attrs="{'invisible': ['|', ('axb_allowed', '=', False), ('move_type', '=', 'entry')], 'readonly': [('state', '!=', 'draft')]}"/>
+                <field name="axb_remark" groups="axs_backdate.group_axb_backdate"
+                      
+                       placeholder="Why is this document backdated?" attrs="{'invisible': ['|', '|', ('axb_allowed', '=', False), ('move_type', '=', 'entry'), ('axb_remark_mode', '=', 'none')], 'readonly': [('state', '!=', 'draft')], 'required': ['&amp;', ('axb_backdate', '!=', False), ('axb_remark_mode', '=', 'required')]}"/>
+            </field>
+        </field>
+    </record>
+</odoo>

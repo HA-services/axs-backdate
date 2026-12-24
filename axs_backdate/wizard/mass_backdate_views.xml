@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_mass_backdate_form" model="ir.ui.view">
+        <field name="name">axb.mass.backdate.form</field>
+        <field name="model">axb.mass.backdate</field>
+        <field name="arch" type="xml">
+            <form string="Mass Assign Backdate">
+                <field name="res_model" invisible="1"/>
+                <field name="res_ids" invisible="1"/>
+                <field name="is_date" invisible="1"/>
+                <field name="remark_mode" invisible="1"/>
+                <div class="alert alert-info mb-3" role="status">
+                    <strong><field name="record_count" class="d-inline"/> <field name="document_label" class="d-inline"/></strong>
+                    <span> selected. </span>
+                    <field name="summary" class="d-inline"/>
+                </div>
+                <group>
+                    <field name="backdate" attrs="{'invisible': [('is_date', '!=', False)], 'required': [('is_date', '=', False)]}"/>
+                    <field name="backdate_day" string="Backdate" attrs="{'invisible': [('is_date', '=', False)], 'required': [('is_date', '!=', False)]}"/>
+                    <field name="remark"
+                           placeholder="Why are these documents backdated?" attrs="{'invisible': [('remark_mode', '=', 'none')], 'required': [('remark_mode', '=', 'required')]}"/>
+                </group>
+                <footer>
+                    <button name="action_apply" type="object" string="Apply Backdate" class="btn-primary" data-hotkey="q"/>
+                    <button special="cancel" string="Cancel" class="btn-secondary" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_mass_backdate_sale_order" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="sale.model_sale_order"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+
+    <record id="action_mass_backdate_purchase_order" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="purchase.model_purchase_order"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+
+    <record id="action_mass_backdate_account_move" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+
+    <record id="action_mass_backdate_account_payment" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="account.model_account_payment"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+
+    <record id="action_mass_backdate_stock_picking" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="stock.model_stock_picking"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+
+    <record id="action_mass_backdate_stock_scrap" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="stock.model_stock_scrap"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+
+    <record id="action_mass_backdate_mrp_production" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="mrp.model_mrp_production"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+
+    <record id="action_mass_backdate_mrp_unbuild" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="mrp.model_mrp_unbuild"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+
+    <record id="action_mass_backdate_stock_quant" model="ir.actions.act_window">
+        <field name="name">Mass Assign Backdate</field>
+        <field name="res_model">axb.mass.backdate</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="stock.model_stock_quant"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('axs_backdate.group_axb_backdate'))]"/>
+    </record>
+</odoo>

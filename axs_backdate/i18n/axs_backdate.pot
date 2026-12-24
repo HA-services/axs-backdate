@@ -1,0 +1,1198 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* axs_backdate
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 11:45+0000\n"
+"PO-Revision-Date: 2026-12-24 11:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid "%(count)s documents backdated."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_engine.py:0
+msgid ""
+"%(entry)s cannot be dated %(day)s: that period is locked for posting. Odoo "
+"would have used %(open)s instead. Change the lock dates in Accounting "
+"settings or choose another date."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_log.py:0
+msgid ""
+"%(moves)s stock moves and %(entries)s journal entries dated on the backdate."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid "%(moves)s stock moves and %(entries)s journal entries updated."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_engine.py:0
+msgid ""
+"%s is matched with payments in a foreign currency. Changing its date would "
+"change its amounts under the matching. Unreconcile it first, backdate it, "
+"then reconcile it again."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "<span class=\"o_light_label\">days</span>"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mass_backdate_form
+msgid "<span> selected. </span>"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_mixin.py:0
+msgid "A backdate cannot be in the future."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_mixin.py:0
+msgid "A remark is mandatory when backdating %s."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__source
+msgid "Applied By"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mass_backdate_form
+msgid "Apply Backdate"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_account_bank_statement_line__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_account_move__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_account_payment__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__new_display
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_mixin__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_production__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_unbuild__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_purchase_order__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_sale_order__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_picking__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_quant__axb_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_scrap__axb_backdate
+#: model:ir.module.category,name:axs_backdate.module_category_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_search
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mass_backdate_form
+msgid "Backdate"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_account_bank_statement_line__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_account_move__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_account_payment__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_mixin__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_production__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_unbuild__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_purchase_order__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_sale_order__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_picking__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_quant__axb_allowed
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_scrap__axb_allowed
+msgid "Backdate Allowed"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_pivot
+msgid "Backdate Analysis"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.ui.menu,name:axs_backdate.menu_backdate_root
+msgid "Backdate Audit"
+msgstr ""
+
+#. module: axs_backdate
+#: model:res.groups,name:axs_backdate.group_axb_auditor
+msgid "Backdate Auditor"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__backdate_day
+msgid "Backdate Date"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__new_date
+msgid "Backdate Date and Time"
+msgstr ""
+
+#. module: axs_backdate
+#: model:res.groups,name:axs_backdate.group_axb_backdate
+msgid "Backdate Documents"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_axb_backdate_engine
+msgid "Backdate Engine"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_inventory_enabled
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_inventory_enabled
+msgid "Backdate Inventory Adjustments"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_invoice_enabled
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_invoice_enabled
+msgid "Backdate Invoices and Bills"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.actions.act_window,name:axs_backdate.action_backdate_log
+#: model:ir.model,name:axs_backdate.model_axb_backdate_log
+#: model:ir.ui.menu,name:axs_backdate.menu_backdate_log
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_account_move_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_account_payment_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mrp_production_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mrp_unbuild_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_purchase_order_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_sale_order_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_stock_picking_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_stock_scrap_form_backdate
+msgid "Backdate Log"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_account_bank_statement_line__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_account_move__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_account_payment__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_mixin__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_production__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_unbuild__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_purchase_order__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_sale_order__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_picking__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_quant__axb_log_count
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_scrap__axb_log_count
+msgid "Backdate Logs"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_mrp_enabled
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_mrp_enabled
+msgid "Backdate Manufacturing"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_axb_backdate_mixin
+msgid "Backdate Mixin"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_payment_enabled
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_payment_enabled
+msgid "Backdate Payments"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_purchase_enabled
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_purchase_enabled
+msgid "Backdate Purchase Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_account_bank_statement_line__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_account_move__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_account_payment__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_mixin__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_production__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_unbuild__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_purchase_order__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_sale_order__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_picking__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_quant__axb_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_scrap__axb_remark
+msgid "Backdate Remark"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_account_bank_statement_line__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_account_move__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_account_payment__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_mixin__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_production__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_mrp_unbuild__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_purchase_order__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_sale_order__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_picking__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_quant__axb_remark_mode
+#: model:ir.model.fields,field_description:axs_backdate.field_stock_scrap__axb_remark_mode
+msgid "Backdate Remark Mode"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_sale_enabled
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_sale_enabled
+msgid "Backdate Sales Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_scrap_enabled
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_scrap_enabled
+msgid "Backdate Scrap Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_picking_enabled
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_picking_enabled
+msgid "Backdate Transfers"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid "Backdate applied"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Backdate deliveries and invoices too"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Backdate receipts and bills too"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_log.py:0
+msgid "Backdated to %(new)s (was %(old)s)."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_log.py:0
+msgid "Backdated to %(new)s."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/purchase_order.py:0
+#: code:addons/axs_backdate/models/sale_order.py:0
+msgid "Backdated with %s"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_graph
+msgid "Backdates"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_mixin.py:0
+msgid "Backdates older than %(days)s days are not allowed for %(company)s."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_res_company__axb_max_days
+#: model:ir.model.fields,help:axs_backdate.field_res_config_settings__axb_max_days
+msgid ""
+"Backdates older than this number of days are refused. 0 means no limit."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid "Backdating %(documents)s is disabled for %(company)s in Settings."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_mixin.py:0
+msgid ""
+"Backdating %(documents)s is disabled for %(company)s. Enable it in Settings."
+msgstr ""
+
+#. module: axs_backdate
+#: model:res.groups,comment:axs_backdate.group_axb_backdate
+msgid "Can enter backdates on documents and use Mass Assign Backdate."
+msgstr ""
+
+#. module: axs_backdate
+#: model:res.groups,comment:axs_backdate.group_axb_auditor
+msgid ""
+"Can open the Backdate Audit app and see every backdate log of the allowed "
+"companies."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mass_backdate_form
+msgid "Cancel"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__company_id
+msgid "Company"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid ""
+"Confirmation date, plus receipts and bills when linked documents are on."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"Confirmed orders get the new confirmation date. With linked documents "
+"enabled in Settings, their receipts and bills are backdated too. Requests "
+"for quotation get the backdate for their confirmation."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"Confirmed orders get the new order date. With linked documents enabled in "
+"Settings, their deliveries and invoices are backdated too. Quotations get "
+"the backdate for their confirmation."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"Confirmed payments and their journal entries get the new date. Drafts get it"
+" when confirmed."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Controls"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid ""
+"Counted quantities applied on a past date, with their stock moves and "
+"valuation."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__create_uid
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__create_date
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__date_only
+msgid "Date Only"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Date of customer and vendor payments and their journal entries."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_form
+msgid "Dated on the Backdate"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_form
+msgid "Dates"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_res_company__axb_sale_propagate
+#: model:ir.model.fields,help:axs_backdate.field_res_config_settings__axb_sale_propagate
+msgid ""
+"Deliveries and invoices created from a backdated sales order get the same "
+"backdate."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_form
+msgid "Details"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__display_name
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__reference
+msgid "Document"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__doc_type
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_search
+msgid "Document Type"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__document_label
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Documents"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"Done manufacturing orders, their component and finished product moves, "
+"valuation and journal entries get the new date. Other orders get it when "
+"marked as done."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"Done scrap orders, their stock moves, valuation and journal entries get the "
+"new date. Drafts get it when validated."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"Done transfers, their stock moves, valuation and journal entries get the new"
+" date. Other transfers get it when validated."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"Done unbuild orders and their stock moves get the new date. Drafts get it "
+"when unbuilt."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid "Enter the backdate."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.actions.act_window,help:axs_backdate.action_backdate_log
+msgid ""
+"Every backdate applied to a document, on its form or with Mass Assign Backdate, is recorded here with\n"
+"                the previous and new date, the user, the remark and the stock moves and journal entries updated."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__source__linked
+msgid "From the source document"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__id
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__id
+msgid "ID"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__doc_type__inventory
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Inventory Adjustments"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid ""
+"Invoice and accounting date of invoices, bills, credit notes and debit "
+"notes."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__doc_type__invoice
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Invoices and Bills"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__is_date
+msgid "Is Date"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__account_move_count
+msgid "Journal Entries"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_list
+msgid "Journal entries"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_axb_backdate_log__account_move_count
+msgid "Journal entries dated on the backdate."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_axb_backdate_log__renumbered
+msgid ""
+"Journal entries whose number changed because the new date falls in another "
+"period."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__write_uid
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__write_date
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_form
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_list
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_search
+msgid "Logged On"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_search
+msgid "Logged Today"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Manage Users"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__account_move__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__account_payment__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_mixin__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_mass_backdate__remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__mrp_production__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__mrp_unbuild__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__purchase_order__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_inventory_remark__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_invoice_remark__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_mrp_remark__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_payment_remark__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_picking_remark__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_purchase_remark__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_sale_remark__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_scrap_remark__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__sale_order__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_picking__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_quant__axb_remark_mode__required
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_scrap__axb_remark_mode__required
+msgid "Mandatory"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__doc_type__mrp
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Manufacturing"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_mrp_production
+msgid "Manufacturing Order"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid ""
+"Manufacturing and unbuild orders with component and finished product moves."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_search
+msgid "Mass Assign"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_account_move
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_account_payment
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_mrp_production
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_mrp_unbuild
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_purchase_order
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_sale_order
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_stock_picking
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_stock_quant
+#: model:ir.actions.act_window,name:axs_backdate.action_mass_backdate_stock_scrap
+#: model:ir.model,name:axs_backdate.model_axb_mass_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mass_backdate_form
+msgid "Mass Assign Backdate"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_inventory_mass
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_inventory_mass
+msgid "Mass Assign for Inventory Adjustments"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_invoice_mass
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_invoice_mass
+msgid "Mass Assign for Invoices and Bills"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_mrp_mass
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_mrp_mass
+msgid "Mass Assign for Manufacturing"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_payment_mass
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_payment_mass
+msgid "Mass Assign for Payments"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_purchase_mass
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_purchase_mass
+msgid "Mass Assign for Purchase Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_sale_mass
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_sale_mass
+msgid "Mass Assign for Sales Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_scrap_mass
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_scrap_mass
+msgid "Mass Assign for Scrap Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_picking_mass
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_picking_mass
+msgid "Mass Assign for Transfers"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__source__mass
+msgid "Mass assign"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Mass assign from lists"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid "Mass assign is disabled for %(documents)s in Settings."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_mixin.py:0
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid "Mass assign is not available for this document."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_mixin.py:0
+msgid "Mass assign of backdates is disabled for %(documents)s in Settings."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_max_days
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_max_days
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Maximum Days in the Past"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__res_model
+msgid "Model"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.actions.act_window,help:axs_backdate.action_backdate_log
+msgid "No backdate recorded yet"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_form
+msgid "No remark"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__account_move__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__account_payment__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_mixin__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_mass_backdate__remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__mrp_production__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__mrp_unbuild__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__purchase_order__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_inventory_remark__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_invoice_remark__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_mrp_remark__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_payment_remark__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_picking_remark__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_purchase_remark__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_sale_remark__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_scrap_remark__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__sale_order__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_picking__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_quant__axb_remark_mode__none
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_scrap__axb_remark_mode__none
+msgid "Not used"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__source__document
+msgid "On the document"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid ""
+"Only users with the Backdate Documents access right see backdate fields and "
+"Mass Assign Backdate. Auditors open the Backdate Audit app."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_form
+msgid "Open Document"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_list
+msgid "Open the document"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__account_move__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__account_payment__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_mixin__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_mass_backdate__remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__mrp_production__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__mrp_unbuild__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__purchase_order__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_inventory_remark__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_invoice_remark__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_mrp_remark__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_payment_remark__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_picking_remark__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_purchase_remark__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_sale_remark__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__res_company__axb_scrap_remark__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__sale_order__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_picking__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_quant__axb_remark_mode__optional
+#: model:ir.model.fields.selection,name:axs_backdate.selection__stock_scrap__axb_remark_mode__optional
+msgid "Optional"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid ""
+"Order date on confirmation, plus deliveries and invoices when linked "
+"documents are on."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_account_payment
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__doc_type__payment
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Payments"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"Posted entries get the new invoice and accounting date; Odoo renumbers an "
+"entry when the date falls in another numbering period. Drafts get it when "
+"posted."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__old_display
+msgid "Previous Date"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__old_date
+msgid "Previous Date and Time"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_purchase_order
+msgid "Purchase Order"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__doc_type__purchase
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Purchase Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_stock_quant
+msgid "Quants"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_res_company__axb_purchase_propagate
+#: model:ir.model.fields,help:axs_backdate.field_res_config_settings__axb_purchase_propagate
+msgid ""
+"Receipts and bills created from a backdated purchase order get the same "
+"backdate."
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid ""
+"Receipts, deliveries and internal transfers with their stock moves, "
+"valuation and journal entries."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__res_id
+msgid "Record ID"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid ""
+"Refuse backdates older than this number of days. 0 means no limit. Future "
+"dates are always refused."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__remark
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__remark
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_form
+msgid "Remark"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__remark_mode
+msgid "Remark Mode"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_inventory_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_inventory_remark
+msgid "Remark for Inventory Adjustments"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_invoice_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_invoice_remark
+msgid "Remark for Invoices and Bills"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_mrp_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_mrp_remark
+msgid "Remark for Manufacturing"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_payment_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_payment_remark
+msgid "Remark for Payments"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_purchase_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_purchase_remark
+msgid "Remark for Purchase Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_sale_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_sale_remark
+msgid "Remark for Sales Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_scrap_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_scrap_remark
+msgid "Remark for Scrap Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_picking_remark
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_picking_remark
+msgid "Remark for Transfers"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_log.py:0
+msgid "Remark: %s"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__renumbered
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_search
+msgid "Renumbered Entries"
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_log.py:0
+msgid "Renumbered: %s"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__res_ids
+msgid "Res"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__res_model
+msgid "Res Model"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__doc_type__sale
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Sales Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_stock_scrap
+msgid "Scrap"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__doc_type__scrap
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Scrap Orders"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Scrap date with its stock moves, valuation and journal entries."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid "Select at least one document."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__record_count
+msgid "Selected Documents"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.actions.act_window,name:axs_backdate.action_backdate_settings
+#: model:ir.ui.menu,name:axs_backdate.menu_backdate_settings
+msgid "Settings"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_stock_move
+msgid "Stock Move"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__stock_move_count
+msgid "Stock Moves"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_list
+msgid "Stock moves"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_axb_backdate_log__stock_move_count
+msgid "Stock moves dated on the backdate."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/wizard/mass_backdate.py:0
+msgid ""
+"The counted lines get the backdate. When the adjustment is applied, its "
+"stock moves, valuation and journal entries are recorded on that date."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_axb_backdate_log__date_only
+msgid "The document has a date, not a date and time."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_axb_backdate_mixin__axb_backdate
+#: model:ir.model.fields,help:axs_backdate.field_mrp_production__axb_backdate
+#: model:ir.model.fields,help:axs_backdate.field_mrp_unbuild__axb_backdate
+#: model:ir.model.fields,help:axs_backdate.field_purchase_order__axb_backdate
+#: model:ir.model.fields,help:axs_backdate.field_sale_order__axb_backdate
+#: model:ir.model.fields,help:axs_backdate.field_stock_picking__axb_backdate
+#: model:ir.model.fields,help:axs_backdate.field_stock_quant__axb_backdate
+#: model:ir.model.fields,help:axs_backdate.field_stock_scrap__axb_backdate
+msgid ""
+"The document is recorded on this date when it is confirmed, validated or "
+"posted, together with its stock moves and journal entries."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_account_bank_statement_line__axb_backdate
+#: model:ir.model.fields,help:axs_backdate.field_account_move__axb_backdate
+msgid ""
+"The invoice date and the accounting date are set to this date when the "
+"document is posted."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_account_payment__axb_backdate
+msgid ""
+"The payment and its journal entry are dated on this day when it is "
+"confirmed."
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_stock_picking
+msgid "Transfer"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields.selection,name:axs_backdate.selection__axb_backdate_log__doc_type__picking
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Transfers"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model,name:axs_backdate.model_mrp_unbuild
+msgid "Unbuild Order"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_purchase_propagate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_purchase_propagate
+msgid "Use the Purchase Order Backdate on Receipts and Bills"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_company__axb_sale_propagate
+#: model:ir.model.fields,field_description:axs_backdate.field_res_config_settings__axb_sale_propagate
+msgid "Use the Sales Order Backdate on Deliveries and Invoices"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_backdate_log__user_id
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_backdate_log_search
+msgid "User"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,field_description:axs_backdate.field_axb_mass_backdate__summary
+msgid "What Happens"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.res_config_settings_view_form
+msgid "Who Can Backdate"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mass_backdate_form
+msgid "Why are these documents backdated?"
+msgstr ""
+
+#. module: axs_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_account_move_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_account_payment_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mrp_production_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_mrp_unbuild_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_purchase_order_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_sale_order_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_stock_picking_form_backdate
+#: model_terms:ir.ui.view,arch_db:axs_backdate.view_stock_scrap_form_backdate
+msgid "Why is this document backdated?"
+msgstr ""
+
+#. module: axs_backdate
+#: model:ir.model.fields,help:axs_backdate.field_account_bank_statement_line__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_account_move__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_account_payment__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_axb_backdate_mixin__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_mrp_production__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_mrp_unbuild__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_purchase_order__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_sale_order__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_stock_picking__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_stock_quant__axb_remark
+#: model:ir.model.fields,help:axs_backdate.field_stock_scrap__axb_remark
+msgid "Why the document is backdated. Kept in the audit log."
+msgstr ""
+
+#. module: axs_backdate
+#. odoo-python
+#: code:addons/axs_backdate/models/backdate_mixin.py:0
+msgid ""
+"You are not allowed to backdate documents. Ask an administrator for the "
+"\"Backdate Documents\" access right."
+msgstr ""
