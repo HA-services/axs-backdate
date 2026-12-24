@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_backdate_root" name="Backdate Audit" sequence="200"
+              web_icon="axs_backdate,static/description/icon.png"
+              groups="axs_backdate.group_axb_auditor"/>
+    <menuitem id="menu_backdate_log" name="Backdate Log" parent="menu_backdate_root" sequence="10"
+              action="action_backdate_log"/>
+    <menuitem id="menu_backdate_settings" name="Settings" parent="menu_backdate_root" sequence="90"
+              action="action_backdate_settings" groups="base.group_system"/>
+</odoo>

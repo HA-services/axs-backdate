@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_mrp_production_form_backdate" model="ir.ui.view">
+        <field name="name">mrp.production.form.axs.backdate</field>
+        <field name="model">mrp.production</field>
+        <field name="inherit_id" ref="mrp.mrp_production_form_view"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_axb_logs" type="object" class="oe_stat_button" icon="fa-history"
+                        invisible="axb_log_count == 0" groups="axs_backdate.group_axb_backdate,axs_backdate.group_axb_auditor">
+                    <field name="axb_log_count" widget="statinfo" string="Backdate Log"/>
+                </button>
+            </div>
+            <field name="user_id" position="after">
+                <field name="axb_allowed" invisible="1"/>
+                <field name="axb_remark_mode" invisible="1"/>
+                <field name="axb_backdate" groups="axs_backdate.group_axb_backdate" invisible="not axb_allowed" readonly="state in ('done', 'cancel')"/>
+                <field name="axb_remark" groups="axs_backdate.group_axb_backdate" invisible="not axb_allowed or axb_remark_mode == 'none'"
+                       readonly="state in ('done', 'cancel')" required="axb_backdate and axb_remark_mode == 'required'"
+                       placeholder="Why is this document backdated?"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_mrp_unbuild_form_backdate" model="ir.ui.view">
+        <field name="name">mrp.unbuild.form.axs.backdate</field>
+        <field name="model">mrp.unbuild</field>
+        <field name="inherit_id" ref="mrp.mrp_unbuild_form_view"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_axb_logs" type="object" class="oe_stat_button" icon="fa-history"
+                        invisible="axb_log_count == 0" groups="axs_backdate.group_axb_backdate,axs_backdate.group_axb_auditor">
+                    <field name="axb_log_count" widget="statinfo" string="Backdate Log"/>
+                </button>
+            </div>
+            <field name="mo_id" position="after">
+                <field name="axb_allowed" invisible="1"/>
+                <field name="axb_remark_mode" invisible="1"/>
+                <field name="axb_backdate" groups="axs_backdate.group_axb_backdate" invisible="not axb_allowed" readonly="state == 'done'"/>
+                <field name="axb_remark" groups="axs_backdate.group_axb_backdate" invisible="not axb_allowed or axb_remark_mode == 'none'"
+                       readonly="state == 'done'" required="axb_backdate and axb_remark_mode == 'required'"
+                       placeholder="Why is this document backdated?"/>
+            </field>
+        </field>
+    </record>
+</odoo>

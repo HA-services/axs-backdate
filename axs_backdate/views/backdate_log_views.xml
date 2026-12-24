@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_backdate_log_list" model="ir.ui.view">
+        <field name="name">axb.backdate.log.list</field>
+        <field name="model">axb.backdate.log</field>
+        <field name="arch" type="xml">
+            <tree create="0" edit="0" delete="0">
+                <field name="create_date" string="Logged On"/>
+                <field name="reference"/>
+                <field name="doc_type"/>
+                <field name="old_display"/>
+                <field name="new_display"/>
+                <field name="new_date" optional="hide"/>
+                <field name="user_id" widget="many2one_avatar_user"/>
+                <field name="source"/>
+                <field name="remark" optional="show"/>
+                <field name="stock_move_count" optional="show" sum="Stock moves"/>
+                <field name="account_move_count" optional="show" sum="Journal entries"/>
+                <field name="renumbered" optional="hide"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+                <button name="action_open_document" type="object" icon="fa-external-link" title="Open the document"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_backdate_log_form" model="ir.ui.view">
+        <field name="name">axb.backdate.log.form</field>
+        <field name="model">axb.backdate.log</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0" delete="0">
+                <header>
+                    <button name="action_open_document" type="object" string="Open Document" class="btn-primary"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="reference"/>
+                        <h1><field name="reference"/></h1>
+                    </div>
+                    <group>
+                        <group string="Dates">
+                            <field name="old_display"/>
+                            <field name="new_display"/>
+                            <field name="create_date" string="Logged On"/>
+                        </group>
+                        <group string="Details">
+                            <field name="doc_type"/>
+                            <field name="source"/>
+                            <field name="user_id" widget="many2one_avatar_user"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                        <group string="Dated on the Backdate">
+                            <field name="stock_move_count"/>
+                            <field name="account_move_count"/>
+                            <field name="renumbered" invisible="not renumbered"/>
+                        </group>
+                    </group>
+                    <separator string="Remark"/>
+                    <field name="remark" nolabel="1" placeholder="No remark"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_backdate_log_search" model="ir.ui.view">
+        <field name="name">axb.backdate.log.search</field>
+        <field name="model">axb.backdate.log</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="reference"/>
+                <field name="user_id"/>
+                <field name="remark"/>
+                <filter name="today" string="Logged Today"
+                        domain="[('create_date', '&gt;=', context_today().strftime('%Y-%m-%d'))]"/>
+                <filter name="mass" string="Mass Assign" domain="[('source', '=', 'mass')]"/>
+                <filter name="renumbered" string="Renumbered Entries" domain="[('renumbered', '!=', False)]"/>
+                <separator/>
+                <filter name="group_type" string="Document Type" context="{'group_by': 'doc_type'}"/>
+                <filter name="group_user" string="User" context="{'group_by': 'user_id'}"/>
+                <filter name="group_new_date" string="Backdate" context="{'group_by': 'new_date:month'}"/>
+                <filter name="group_logged" string="Logged On" context="{'group_by': 'create_date:month'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_backdate_log_pivot" model="ir.ui.view">
+        <field name="name">axb.backdate.log.pivot</field>
+        <field name="model">axb.backdate.log</field>
+        <field name="arch" type="xml">
+            <pivot string="Backdate Analysis">
+                <field name="doc_type" type="row"/>
+                <field name="create_date" interval="month" type="col"/>
+                <field name="stock_move_count" type="measure"/>
+                <field name="account_move_count" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_backdate_log_graph" model="ir.ui.view">
+        <field name="name">axb.backdate.log.graph</field>
+        <field name="model">axb.backdate.log</field>
+        <field name="arch" type="xml">
+            <graph string="Backdates" type="bar">
+                <field name="doc_type"/>
+                <field name="user_id"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="action_backdate_log" model="ir.actions.act_window">
+        <field name="name">Backdate Log</field>
+        <field name="res_model">axb.backdate.log</field>
+        <field name="view_mode">tree,form,pivot,graph</field>
+        <field name="context">{'create': False}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No backdate recorded yet</p>
+            <p>Every backdate applied to a document, on its form or with Mass Assign Backdate, is recorded here with
+                the previous and new date, the user, the remark and the stock moves and journal entries updated.</p>
+        </field>
+    </record>
+</odoo>
