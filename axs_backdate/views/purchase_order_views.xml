@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_purchase_order_form_backdate" model="ir.ui.view">
+        <field name="name">purchase.order.form.axs.backdate</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_axb_logs" type="object" class="oe_stat_button" icon="fa-history"
+                        invisible="axb_log_count == 0" groups="axs_backdate.group_axb_backdate,axs_backdate.group_axb_auditor">
+                    <field name="axb_log_count" widget="statinfo" string="Backdate Log"/>
+                </button>
+            </div>
+            <field name="partner_ref" position="after">
+                <field name="axb_allowed" invisible="1"/>
+                <field name="axb_remark_mode" invisible="1"/>
+                <field name="axb_backdate" groups="axs_backdate.group_axb_backdate" invisible="not axb_allowed" readonly="state not in ('draft', 'sent', 'to approve')"/>
+                <field name="axb_remark" groups="axs_backdate.group_axb_backdate" invisible="not axb_allowed or axb_remark_mode == 'none'"
+                       readonly="state not in ('draft', 'sent', 'to approve')" required="axb_backdate and axb_remark_mode == 'required'"
+                       placeholder="Why is this document backdated?"/>
+            </field>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_backdate_log_user,backdate log user,axb.backdate.log,group_axb_backdate,r,
+access_backdate_log_auditor,backdate log auditor,axb.backdate.log,group_axb_auditor,r,
+access_mass_backdate_user,mass backdate user,axb.mass.backdate,group_axb_backdate,crud,
+rule_backdate_log_company,Backdate log: allowed companies,axb.backdate.log,,crud,"[('company_id', 'in', company_ids)]"
