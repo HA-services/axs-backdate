@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.axs.backdate</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="95"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Backdate" string="Backdate" name="axs_backdate" groups="base.group_system">
+                    <block title="Documents" name="axb_documents">
+                    <setting id="axb_setting_sale" string="Sales Orders" help="Order date on confirmation, plus deliveries and invoices when linked documents are on.">
+                        <field name="axb_sale_enabled"/>
+                        <div class="content-group mt-2" invisible="not axb_sale_enabled">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_sale_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_sale_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_sale_mass" class="me-2"/>
+                                    <label for="axb_sale_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_sale_propagate" class="me-2"/>
+                                    <label for="axb_sale_propagate" string="Backdate deliveries and invoices too" class="o_light_label"/>
+                                </div>
+                            </div>
+                    </setting>
+                    <setting id="axb_setting_purchase" string="Purchase Orders" help="Confirmation date, plus receipts and bills when linked documents are on.">
+                        <field name="axb_purchase_enabled"/>
+                        <div class="content-group mt-2" invisible="not axb_purchase_enabled">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_purchase_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_purchase_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_purchase_mass" class="me-2"/>
+                                    <label for="axb_purchase_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_purchase_propagate" class="me-2"/>
+                                    <label for="axb_purchase_propagate" string="Backdate receipts and bills too" class="o_light_label"/>
+                                </div>
+                            </div>
+                    </setting>
+                    <setting id="axb_setting_invoice" string="Invoices and Bills" help="Invoice and accounting date of invoices, bills, credit notes and debit notes.">
+                        <field name="axb_invoice_enabled"/>
+                        <div class="content-group mt-2" invisible="not axb_invoice_enabled">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_invoice_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_invoice_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_invoice_mass" class="me-2"/>
+                                    <label for="axb_invoice_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                    </setting>
+                    <setting id="axb_setting_payment" string="Payments" help="Date of customer and vendor payments and their journal entries.">
+                        <field name="axb_payment_enabled"/>
+                        <div class="content-group mt-2" invisible="not axb_payment_enabled">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_payment_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_payment_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_payment_mass" class="me-2"/>
+                                    <label for="axb_payment_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                    </setting>
+                    <setting id="axb_setting_picking" string="Transfers" help="Receipts, deliveries and internal transfers with their stock moves, valuation and journal entries.">
+                        <field name="axb_picking_enabled"/>
+                        <div class="content-group mt-2" invisible="not axb_picking_enabled">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_picking_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_picking_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_picking_mass" class="me-2"/>
+                                    <label for="axb_picking_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                    </setting>
+                    <setting id="axb_setting_scrap" string="Scrap Orders" help="Scrap date with its stock moves, valuation and journal entries.">
+                        <field name="axb_scrap_enabled"/>
+                        <div class="content-group mt-2" invisible="not axb_scrap_enabled">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_scrap_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_scrap_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_scrap_mass" class="me-2"/>
+                                    <label for="axb_scrap_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                    </setting>
+                    <setting id="axb_setting_mrp" string="Manufacturing" help="Manufacturing and unbuild orders with component and finished product moves.">
+                        <field name="axb_mrp_enabled"/>
+                        <div class="content-group mt-2" invisible="not axb_mrp_enabled">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_mrp_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_mrp_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_mrp_mass" class="me-2"/>
+                                    <label for="axb_mrp_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                    </setting>
+                    <setting id="axb_setting_inventory" string="Inventory Adjustments" help="Counted quantities applied on a past date, with their stock moves and valuation.">
+                        <field name="axb_inventory_enabled"/>
+                        <div class="content-group mt-2" invisible="not axb_inventory_enabled">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label for="axb_inventory_remark" string="Remark" class="o_light_label mb-0"/>
+                                    <field name="axb_inventory_remark" class="w-auto"/>
+                                </div>
+                                <div class="mt-2">
+                                    <field name="axb_inventory_mass" class="me-2"/>
+                                    <label for="axb_inventory_mass" string="Mass assign from lists" class="o_light_label"/>
+                                </div>
+                            </div>
+                    </setting>
+                    </block>
+                    <block title="Controls" name="axb_controls">
+                        <setting id="axb_setting_max_days" string="Maximum Days in the Past" help="Refuse backdates older than this number of days. 0 means no limit. Future dates are always refused.">
+                            <div class="content-group">
+                                <field name="axb_max_days" class="w-auto"/> <span class="o_light_label">days</span>
+                            </div>
+                        </setting>
+                        <setting id="axb_setting_access" string="Who Can Backdate" help="Only users with the Backdate Documents access right see backdate fields and Mass Assign Backdate. Auditors open the Backdate Audit app.">
+                            <div class="content-group">
+                                <button name="%(base.action_res_users)d" type="action" string="Manage Users" icon="oi-arrow-right" class="btn-link"/>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_backdate_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">inline</field>
+        <field name="context">{'module': 'axs_backdate', 'bin_size': False}</field>
+    </record>
+</odoo>
